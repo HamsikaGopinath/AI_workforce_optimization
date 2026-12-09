@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Databases / runtime artifacts
+database.db
+*.db
+*.sqlite
+*.sqlite3
+logs/
+output/
+reports/png/
